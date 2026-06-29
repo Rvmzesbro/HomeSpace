@@ -1,0 +1,23 @@
+name: homespace_mobile
+description: Mobile client for HomeSpace real estate listings.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^10.1.0
+  http: ^1.6.0
+  image_picker: ^1.1.2
+  signalr_netcore: ^1.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

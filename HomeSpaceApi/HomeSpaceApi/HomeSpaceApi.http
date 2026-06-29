@@ -1,0 +1,33 @@
+@HomeSpaceApi_HostAddress = http://localhost:5140
+@token = paste-token-here
+
+POST {{HomeSpaceApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "ramazan@example.com",
+  "password": "123456"
+}
+
+###
+
+GET {{HomeSpaceApi_HostAddress}}/api/listings?query=Москва&sortBy=date_desc
+Accept: application/json
+
+###
+
+GET {{HomeSpaceApi_HostAddress}}/api/listings/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###
+
+POST {{HomeSpaceApi_HostAddress}}/api/favorites/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###
+
+GET {{HomeSpaceApi_HostAddress}}/api/chats
+Authorization: Bearer {{token}}
+Accept: application/json
